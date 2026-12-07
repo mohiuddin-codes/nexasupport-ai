@@ -30,4 +30,4 @@ Download `index.html` and open it in any browser.
 
 ## Author
 
-Orkid, student of Information and Communication Engineering, University of Rajshahi.
+A T M Mohiuddin , student of Information and Communication Engineering, University of Rajshahi.
