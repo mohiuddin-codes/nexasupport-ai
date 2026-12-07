@@ -29,5 +29,4 @@ HTML, CSS and vanilla JavaScript in a single file. Charts are drawn with inline 
 Download `index.html` and open it in any browser.
 
 ## Author
-
-A T M Mohiuddin , student of Information and Communication Engineering, University of Rajshahi.
+[Mohiuddin](https://github.com/mohiuddin-codes) , student of Information and Communication Engineering, University of Rajshahi.
